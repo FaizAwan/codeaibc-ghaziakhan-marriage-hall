@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-marriage-hall
-marriage-hall by Ghazia Khan
+# marriage-hall
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/marriage-hall/
